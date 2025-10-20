@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+/* Font families - make sure to match with font config in layout.tsx */
+:root {
+  --font-jost: 'Jost', sans-serif;
+  --font-oxanium: 'Oxanium';
+}
+
+/* Apply global font family */
+html, body {
+  font-family: var(--font-jost);
+  scroll-behavior: smooth;
+}
+
+/* General resets and body defaults */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Global link styles */
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

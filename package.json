@@ -1,6 +1,0 @@
-{
-  "dependencies": {
-    "chartjs": "^0.3.24",
-    "react-tooltip": "^5.29.1"
-  }
-}

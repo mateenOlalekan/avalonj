@@ -176,7 +176,7 @@ export default function Navbar() {
                 </button>
 
                 {isDropdownOpen && (
-                  <div className="absolute right-0 mt-2 w-64 bg-white rounded-md shadow-lg z-50 border border-gray-200 py-2">
+                  <div className="absolute right-0 mt-2 w-64 bg-white rounded-md shadow-lg z-50 border border-gray-200 p-4">
                     <div className="px-4 py-3 border-b border-gray-100">
                       <div className="flex items-center gap-3">
                         <div className="bg-gray-100 rounded-full p-2">
@@ -184,14 +184,14 @@ export default function Navbar() {
                         </div>
                         <div>
                           <p className="text-sm font-medium text-gray-900">Welcome</p>
-                          <p className="text-xs text-gray-500">Sign in to your account</p>
+                          <p className="text-xs text-white">Sign in to your account</p>
                         </div>
                       </div>
                     </div>
                     <Link
                       href="/login"
                       onClick={() => setIsDropdownOpen(false)}
-                      className="block w-fit px-4 py-3 text-center mx-4 font-medium text-white bg-green-600 hover:bg-green-700 transition-colors  my-2 rounded-md"
+                      className="block w-full px-4 py-3 text-center overflow-hidden  font-medium text-white bg-green-600 hover:bg-green-700 transition-colors  my-2 rounded-md"
                     >
                       Sign In
                     </Link>
